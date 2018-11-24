@@ -1,4 +1,4 @@
-# Taller de Proyecto II-Proyecto Nº 15.1
+## Taller de Proyecto II-Proyecto Nº 15.1
 
 In this repository you will find the Arduino solution
 

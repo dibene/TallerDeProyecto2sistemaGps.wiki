@@ -2,9 +2,11 @@
 
 In this repository you will find the Arduino solution
 
-For more information please visit the following link:
+For more information please visit the following links:
 
-[Bitácora](https://docs.google.com/document/d/1nH0SBOWW2A3RhHKog4iTrcOGDvS1ZMGI_8j_oYYp1mg/edit?usp=sharing)
+* [Bitácora](https://docs.google.com/document/d/1nH0SBOWW2A3RhHKog4iTrcOGDvS1ZMGI_8j_oYYp1mg/edit?usp=sharing)
 
 * [Solución Mobile](https://github.com/LeaCuvelo/iotTransportCombiServer)
+
+* [Sistema Web](https://github.com/dibene/TallerDeProyecto2)
 
